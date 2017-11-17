@@ -10,7 +10,7 @@
 | Task rotation  | Tasks      | -    | x   | x      |      |      | x      | x     | x   | manually       | Rotate   |
 | Shopping list  | Tasks      | -    | x   | x      | x    |      |        |       |     | manually       |          |
 | Potluck        | Tasks      | -    | x   | il     | x    |      |        |       |     | manually       |          |
-| Poll           | Vote       | +    | l   | l      |      | x    |        |       |     | by votes       |          |
+| Poll           | Vote       | +    | l   | l      |      | x    |        |       |     | by votes       | Downvote |
 | Best list      | Vote       | +    | x   | il     |      | x    |        |       |     | by votes       |          |
 | Idea list      | Vote       | -    | x   | il     |      | x    |        | l     | l   | by votes       |          |
 | Collection     | Collection | +    | x   | x      | x    |      |        |       | x   | manually       |          |
