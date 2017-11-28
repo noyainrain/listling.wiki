@@ -1,5 +1,15 @@
 # Feature discussion
 
+## About vision
+
+* The idea of Listling is to fill the gap between collaborative pads and spreadsheets.
+* If you are working on a plain text document, a pad is the way to go. But if you need more
+  structure and support for e.g. ordering, commenting, voting on or assigning to items, give
+  Listling a try.
+* If you are working with tabular data, maybe even do calculations on it, a spreadsheet is the way
+  to go. But if this is too much for your use case and something more streamlined suffices,
+  give Listling a try.
+
 ## Use cases
 
 | Use case       | Category   | Prio | Add | Modify | Like | Vote | Assign | Check | Tag | Order          | Specific |
