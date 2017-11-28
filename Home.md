@@ -30,3 +30,4 @@ For all lists: Everyone can comment on items.
 Further ideas:
 
 * Collaborative photo album
+* Shared contact list
