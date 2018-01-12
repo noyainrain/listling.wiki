@@ -41,3 +41,4 @@ Further ideas:
 
 * Collaborative photo album
 * Shared contact list
+* Chat message bookmarks (forwarding message to a bot will add it to list)
