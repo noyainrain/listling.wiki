@@ -37,6 +37,18 @@
 
 For all lists: Everyone can comment on items.
 
+```js
+const USE_CASES = [
+    # ...
+    {id: "collection", title: "Collection", icon: "archive"},
+    {id: "task", title: "To-Do list", icon: "check"},
+    {id: "schedule", title: "Schedule", icon: "table"},
+    {id: "poll", title: "Poll", icon: "thumbs-up"},
+    {id: "ranking", title: "Ranking", icon: "star"},
+    {id: "playlist", title: "Playlist", icon: "play"}
+];
+```
+
 Further ideas:
 
 * Collaborative photo album
