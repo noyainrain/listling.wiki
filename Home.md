@@ -1,5 +1,25 @@
 # Feature discussion
 
+## Subscribe
+
+* Auto-Subscribe
+  * to list on create
+  * to item on create
+  * to item if user gets responsibility over item another way (assign)
+* Unsubscribe is always possible
+* If user clicks subscribe, ask for channel if not given yet
+* Maybe: On first list interaction, ask if user wants to subscribe (and for channel if not given
+  yet)
+
+```python
+class Item:
+    # Read activity, publish to _activities
+    self.activity = Activity()
+    self._activities = MultiplexActivity(self.activity, self.list.activity)
+    # Or: Read and publish to activity, publish is forwarded to list
+    self.activity = ChainActivity(self.list.activity)
+```
+
 ## About vision
 
 * The idea of Listling is to fill the gap between collaborative pads and spreadsheets.
