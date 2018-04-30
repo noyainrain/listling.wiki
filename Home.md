@@ -1,5 +1,15 @@
 # Feature discussion
 
+## Auto-Sorting items
+
+Items could be sorted automatically in a number of ways that might be useful:
+
+* Voting: By number of votes
+* Time: By start time
+* Tags: By (first) tag name
+* Alphabetically
+* ...
+
 ## Subscribe
 
 * Auto-Subscribe
