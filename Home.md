@@ -1,6 +1,6 @@
 # Feature discussion
 
-## Collect list statistics
+## List statistics
 
 Some list statistics might be interesting, e.g.:
 
