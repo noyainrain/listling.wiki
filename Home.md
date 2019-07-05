@@ -1,5 +1,14 @@
 # Feature discussion
 
+## Collect list statistics
+
+Some list statistics might be interesting, e.g.:
+
+* Count of all lists
+* Count of actual lists, i.e. which were opened at least once after the first day
+
+Experimental branch: https://github.com/noyainrain/listling/tree/list-stats
+
 ## Auto-Sorting items
 
 Items could be sorted automatically in a number of ways that might be useful:
